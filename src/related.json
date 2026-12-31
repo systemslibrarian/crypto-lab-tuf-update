@@ -1,0 +1,7 @@
+[
+  {"id": "pki-chain", "title": "PKI Chain"},
+  {"id": "key-lifecycle", "title": "Key Lifecycle"},
+  {"id": "signed-bytes", "title": "Signed Bytes"},
+  {"id": "log-forge", "title": "Log Forge"},
+  {"id": "frost-threshold", "title": "FROST Threshold"}
+]

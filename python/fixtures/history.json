@@ -1,0 +1,434 @@
+{
+ "timestamp": [
+  {
+   "version": 1,
+   "issued": 0,
+   "expires": 24,
+   "snapshot": 1
+  },
+  {
+   "version": 2,
+   "issued": 12,
+   "expires": 36,
+   "snapshot": 1
+  },
+  {
+   "version": 3,
+   "issued": 24,
+   "expires": 48,
+   "snapshot": 1
+  },
+  {
+   "version": 4,
+   "issued": 36,
+   "expires": 60,
+   "snapshot": 1
+  },
+  {
+   "version": 5,
+   "issued": 48,
+   "expires": 72,
+   "snapshot": 1
+  },
+  {
+   "version": 6,
+   "issued": 60,
+   "expires": 84,
+   "snapshot": 1
+  },
+  {
+   "version": 7,
+   "issued": 72,
+   "expires": 96,
+   "snapshot": 1
+  },
+  {
+   "version": 8,
+   "issued": 84,
+   "expires": 108,
+   "snapshot": 1
+  },
+  {
+   "version": 9,
+   "issued": 96,
+   "expires": 120,
+   "snapshot": 1
+  },
+  {
+   "version": 10,
+   "issued": 108,
+   "expires": 132,
+   "snapshot": 1
+  },
+  {
+   "version": 11,
+   "issued": 120,
+   "expires": 144,
+   "snapshot": 1
+  },
+  {
+   "version": 12,
+   "issued": 132,
+   "expires": 156,
+   "snapshot": 2
+  },
+  {
+   "version": 13,
+   "issued": 144,
+   "expires": 168,
+   "snapshot": 2
+  },
+  {
+   "version": 14,
+   "issued": 156,
+   "expires": 180,
+   "snapshot": 2
+  },
+  {
+   "version": 15,
+   "issued": 168,
+   "expires": 192,
+   "snapshot": 2
+  },
+  {
+   "version": 16,
+   "issued": 180,
+   "expires": 204,
+   "snapshot": 2
+  },
+  {
+   "version": 17,
+   "issued": 192,
+   "expires": 216,
+   "snapshot": 2
+  },
+  {
+   "version": 18,
+   "issued": 204,
+   "expires": 228,
+   "snapshot": 2
+  },
+  {
+   "version": 19,
+   "issued": 216,
+   "expires": 240,
+   "snapshot": 2
+  },
+  {
+   "version": 20,
+   "issued": 228,
+   "expires": 252,
+   "snapshot": 2
+  },
+  {
+   "version": 21,
+   "issued": 240,
+   "expires": 264,
+   "snapshot": 2
+  },
+  {
+   "version": 22,
+   "issued": 252,
+   "expires": 276,
+   "snapshot": 2
+  },
+  {
+   "version": 23,
+   "issued": 264,
+   "expires": 288,
+   "snapshot": 3
+  },
+  {
+   "version": 24,
+   "issued": 276,
+   "expires": 300,
+   "snapshot": 3
+  },
+  {
+   "version": 25,
+   "issued": 288,
+   "expires": 312,
+   "snapshot": 3
+  },
+  {
+   "version": 26,
+   "issued": 300,
+   "expires": 324,
+   "snapshot": 4
+  },
+  {
+   "version": 27,
+   "issued": 312,
+   "expires": 336,
+   "snapshot": 4
+  },
+  {
+   "version": 28,
+   "issued": 324,
+   "expires": 348,
+   "snapshot": 4
+  },
+  {
+   "version": 29,
+   "issued": 336,
+   "expires": 360,
+   "snapshot": 4
+  },
+  {
+   "version": 30,
+   "issued": 348,
+   "expires": 372,
+   "snapshot": 4
+  },
+  {
+   "version": 31,
+   "issued": 360,
+   "expires": 384,
+   "snapshot": 4
+  },
+  {
+   "version": 32,
+   "issued": 372,
+   "expires": 396,
+   "snapshot": 4
+  },
+  {
+   "version": 33,
+   "issued": 384,
+   "expires": 408,
+   "snapshot": 4
+  },
+  {
+   "version": 34,
+   "issued": 396,
+   "expires": 420,
+   "snapshot": 4
+  },
+  {
+   "version": 35,
+   "issued": 408,
+   "expires": 432,
+   "snapshot": 4
+  },
+  {
+   "version": 36,
+   "issued": 420,
+   "expires": 444,
+   "snapshot": 4
+  },
+  {
+   "version": 37,
+   "issued": 432,
+   "expires": 456,
+   "snapshot": 5
+  },
+  {
+   "version": 38,
+   "issued": 444,
+   "expires": 468,
+   "snapshot": 5
+  },
+  {
+   "version": 39,
+   "issued": 456,
+   "expires": 480,
+   "snapshot": 5
+  },
+  {
+   "version": 40,
+   "issued": 468,
+   "expires": 492,
+   "snapshot": 5
+  },
+  {
+   "version": 41,
+   "issued": 480,
+   "expires": 504,
+   "snapshot": 5
+  },
+  {
+   "version": 42,
+   "issued": 492,
+   "expires": 516,
+   "snapshot": 5
+  },
+  {
+   "version": 43,
+   "issued": 504,
+   "expires": 528,
+   "snapshot": 5
+  },
+  {
+   "version": 44,
+   "issued": 516,
+   "expires": 540,
+   "snapshot": 5
+  },
+  {
+   "version": 45,
+   "issued": 528,
+   "expires": 552,
+   "snapshot": 5
+  },
+  {
+   "version": 46,
+   "issued": 540,
+   "expires": 564,
+   "snapshot": 5
+  },
+  {
+   "version": 47,
+   "issued": 552,
+   "expires": 576,
+   "snapshot": 5
+  },
+  {
+   "version": 48,
+   "issued": 564,
+   "expires": 588,
+   "snapshot": 6
+  },
+  {
+   "version": 49,
+   "issued": 576,
+   "expires": 600,
+   "snapshot": 6
+  },
+  {
+   "version": 50,
+   "issued": 588,
+   "expires": 612,
+   "snapshot": 6
+  },
+  {
+   "version": 51,
+   "issued": 600,
+   "expires": 624,
+   "snapshot": 7
+  },
+  {
+   "version": 52,
+   "issued": 612,
+   "expires": 636,
+   "snapshot": 7
+  },
+  {
+   "version": 53,
+   "issued": 624,
+   "expires": 648,
+   "snapshot": 7
+  },
+  {
+   "version": 54,
+   "issued": 636,
+   "expires": 660,
+   "snapshot": 7
+  },
+  {
+   "version": 55,
+   "issued": 648,
+   "expires": 672,
+   "snapshot": 7
+  },
+  {
+   "version": 56,
+   "issued": 660,
+   "expires": 684,
+   "snapshot": 7
+  },
+  {
+   "version": 57,
+   "issued": 672,
+   "expires": 696,
+   "snapshot": 7
+  },
+  {
+   "version": 58,
+   "issued": 684,
+   "expires": 708,
+   "snapshot": 7
+  },
+  {
+   "version": 59,
+   "issued": 696,
+   "expires": 720,
+   "snapshot": 7
+  },
+  {
+   "version": 60,
+   "issued": 708,
+   "expires": 732,
+   "snapshot": 7
+  },
+  {
+   "version": 61,
+   "issued": 720,
+   "expires": 744,
+   "snapshot": 7
+  }
+ ],
+ "snapshot": [
+  {
+   "version": 1,
+   "issued": 0,
+   "expires": 168,
+   "targets": 1
+  },
+  {
+   "version": 2,
+   "issued": 132,
+   "expires": 300,
+   "targets": 1
+  },
+  {
+   "version": 3,
+   "issued": 264,
+   "expires": 432,
+   "targets": 1
+  },
+  {
+   "version": 4,
+   "issued": 300,
+   "expires": 468,
+   "targets": 2
+  },
+  {
+   "version": 5,
+   "issued": 432,
+   "expires": 600,
+   "targets": 2
+  },
+  {
+   "version": 6,
+   "issued": 564,
+   "expires": 732,
+   "targets": 2
+  },
+  {
+   "version": 7,
+   "issued": 600,
+   "expires": 768,
+   "targets": 3
+  }
+ ],
+ "targets": [
+  {
+   "version": 1,
+   "issued": 0,
+   "expires": 2160,
+   "app": "1.4.0"
+  },
+  {
+   "version": 2,
+   "issued": 300,
+   "expires": 2460,
+   "app": "1.4.1"
+  },
+  {
+   "version": 3,
+   "issued": 600,
+   "expires": 2760,
+   "app": "1.4.2"
+  }
+ ]
+}

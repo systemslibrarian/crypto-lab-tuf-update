@@ -1,0 +1,141 @@
+{
+  "ranAt": "2026-12-31T11:37:56.991Z",
+  "baselineBundle": "a1e5df33078858c0ba2da5adb4d06e48",
+  "restoredBundleMatches": true,
+  "killed": 12,
+  "total": 12,
+  "records": [
+    {
+      "id": "M01",
+      "what": "thresholds count signatures from keys the role does not list",
+      "file": "src/tuf/metadata.ts",
+      "owner": "npx vitest run -t \"thresholds count distinct keys\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > Canonical JSON and ECDSA P-256 > thresholds count distinct keys: a repeated signature counts once, and foreign keys not at all"
+    },
+    {
+      "id": "M02",
+      "what": "an unchanged timestamp is trusted for ever: its expiry is not checked (shown on the page)",
+      "file": "src/tuf/client.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every check passes at hour 605, and the client still runs 1\\\\.4\\\\.1\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.8s)"
+    },
+    {
+      "id": "M03",
+      "what": "no rollback checks: older timestamps and snapshots are accepted",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"each check group stops its own attacks\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > each check group stops its own attacks: signatures stop the arbitrary package, expiry stops freeze, consistency stops mix-and-match, rollback and expiry together stop rollback"
+    },
+    {
+      "id": "M04",
+      "what": "no consistency check on targets: a targets file from another day is accepted (shown on the page)",
+      "file": "src/tuf/client.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"a keyless mirror fools the signed list and never the TUF client\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:67:3 › displayed claims › a keyless mirror fools the signed list and never the TUF client; each check group stops its own attack (5.5s)"
+    },
+    {
+      "id": "M05",
+      "what": "every threshold is one: a single stolen root key signs a new root",
+      "file": "src/tuf/metadata.ts",
+      "owner": "npx vitest run -t \"key compromise\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > key compromise: online keys only freeze, for at most the next expiry they cannot re-sign; malware needs the targets key and the online keys, or two root keys"
+    },
+    {
+      "id": "M06",
+      "what": "targets metadata never expires",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"key compromise\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > key compromise: online keys only freeze, for at most the next expiry they cannot re-sign; malware needs the targets key and the online keys, or two root keys"
+    },
+    {
+      "id": "M07",
+      "what": "the downloaded file is not compared with the targets hash",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"a client never trusts a file that is not the one the metadata names\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > a client never trusts a file that is not the one the metadata names"
+    },
+    {
+      "id": "M08",
+      "what": "the signed-list client installs an unsigned list (shown on the page)",
+      "file": "src/tuf/client.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"a keyless mirror fools the signed list and never the TUF client\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:67:3 › displayed claims › a keyless mirror fools the signed list and never the TUF client; each check group stops its own attack (513ms)"
+    },
+    {
+      "id": "M09",
+      "what": "the chain shows a hash that is not the one the timestamp lists",
+      "file": "src/ui/rolesPanel.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the ordinary update: every hash in the chain recomputed\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:39:3 › displayed claims › the ordinary update: every hash in the chain recomputed, every signature verified with node:crypto, 1.4.2 installed (5.5s)"
+    },
+    {
+      "id": "M10",
+      "what": "negative-claim statement removed from the fixture (§4.1d bite, assertion 3)",
+      "file": "src/ui/freezePanel.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every check passes at hour 605\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.6s)"
+    },
+    {
+      "id": "M11",
+      "what": "a check inside the fixture not enforced: the unchanged-timestamp check (§4.1d bite, assertion 2)",
+      "file": "src/tuf/client.ts",
+      "owner": "npx playwright test --project=claims --retries=0 -g \"the negative claim: every check passes at hour 605\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (533ms)"
+    },
+    {
+      "id": "M12",
+      "what": "gate bite: muted text token darkened below 4.5:1",
+      "file": "src/style.css",
+      "owner": "npx playwright test --project=a11y --retries=0 -g \"dark theme$\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "✘  1 [a11y] › e2e/a11y.spec.ts:24:3 › no WCAG A/AA violations in dark theme (1.5s)"
+    }
+  ]
+}

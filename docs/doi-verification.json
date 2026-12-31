@@ -1,0 +1,46 @@
+{
+  "checkedUtc": "2026-12-31",
+  "scope": "Bibliographic checks for every DOI in src/reading.json: the DOI resolves in OpenAlex with the cited title, authors, year and pages. Neither paper is in the Master Catalog. The two entries without a DOI were checked at their official sources: the TUF specification (version 1.0.37, last modified 8 October 2026; Sections 1.5.2, 2.1, 5.3–5.7 and 6.1 as cited) and the USENIX ATC 2017 page for Mercury. No change to cryptographic code, attack exercises or research claims.",
+  "records": [
+    {
+      "doi": "10.1145/1455770.1455841",
+      "title": "A look in the mirror: attacks on package managers",
+      "authors": [
+        "Justin Cappos",
+        "Justin Samuel",
+        "Scott Baker",
+        "John H. Hartman"
+      ],
+      "year": 2008,
+      "openalexId": "W2148542607",
+      "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "pages": "565-574",
+      "catalogId": null,
+      "catalogNote": "Not in the Master Catalog.",
+      "abstractNote": "Notes were checked against the OpenAlex abstract; no section numbers are cited.",
+      "citation": "Justin Cappos, Justin Samuel, Scott Baker and John H. Hartman, “A Look in the Mirror: Attacks on Package Managers,” ACM CCS 2008, pp. 565–574.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/1455770.1455841",
+      "checkedUtc": "2026-12-31"
+    },
+    {
+      "doi": "10.1145/1866307.1866315",
+      "title": "Survivable key compromise in software update systems",
+      "authors": [
+        "Justin Samuel",
+        "Nick Mathewson",
+        "Justin Cappos",
+        "Roger Dingledine"
+      ],
+      "year": 2010,
+      "openalexId": "W2114016378",
+      "venue": "ACM SIGSAC Conference on Computer and Communications Security (CCS)",
+      "pages": "61-72",
+      "catalogId": null,
+      "catalogNote": "Not in the Master Catalog.",
+      "abstractNote": "Notes were checked against the OpenAlex abstract; no section numbers are cited.",
+      "citation": "Justin Samuel, Nick Mathewson, Justin Cappos and Roger Dingledine, “Survivable Key Compromise in Software Update Systems,” ACM CCS 2010, pp. 61–72.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/1866307.1866315",
+      "checkedUtc": "2026-12-31"
+    }
+  ]
+}

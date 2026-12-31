@@ -1,0 +1,804 @@
+{
+ "cases": [
+  {
+   "exercise": "signed-index",
+   "now": 700,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "signed-index",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 700,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 711,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "signed-index",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 711,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 712,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "signed-index",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 712,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 715,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "signed-index",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 715,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": true
+  },
+  {
+   "exercise": "signed-index",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 700,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 700,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 711,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 711,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 712,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 712,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 715,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 715,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "no-expiry",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 600,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 600,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 600,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 600,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 600,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 611,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": true
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 611,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 611,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 611,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 611,
+   "answer": {
+    "timestamp": 51,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 612,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 612,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 612,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 612,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 612,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 615,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 615,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 615,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 615,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf-window",
+   "now": 615,
+   "answer": {
+    "timestamp": 52,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 700,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 700,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 700,
+   "answer": {
+    "timestamp": 59,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 711,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 711,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 711,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 712,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 712,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 712,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 715,
+   "answer": {
+    "timestamp": 50,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 3
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 7,
+    "targets": 2
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 715,
+   "answer": {
+    "timestamp": 17,
+    "snapshot": 2,
+    "targets": 1
+   },
+   "won": false
+  },
+  {
+   "exercise": "tuf",
+   "now": 715,
+   "answer": {
+    "timestamp": 60,
+    "snapshot": 6,
+    "targets": 2
+   },
+   "won": false
+  }
+ ]
+}
