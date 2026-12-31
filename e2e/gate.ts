@@ -655,6 +655,11 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await page.locator('#ro-run').click();
   await expect(page.locator('#ro-out .verdict[data-verdict="installed"]')).toHaveCount(1);
   await scanAt('Roles: 1.4.2 installed, the chain and every check');
+  await page.locator('#ro-files > summary').click();
+  await scanAt('Roles: the signed files opened');
+  await page.locator('#ro-cut').click();
+  await expect(page.locator('#ro-cut-out .verdict[data-verdict="kept"]')).toHaveCount(1, { timeout: 60_000 });
+  await scanAt('Roles: an update cut short');
 
   // ── Signed is not enough ────────────────────────────────────────────────
   await openTab(page, /Signed is not enough/, '#panel-signed');
@@ -670,6 +675,13 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await openTab(page, /Key compromise/, '#panel-compromise');
   await expect(page.locator('#cp-out .verdict[data-verdict="computed"]')).toHaveCount(1, { timeout: 60_000 });
   await scanAt('Compromise: the table for every key set');
+  await page.locator('#cp-timestamp').uncheck();
+  await page.locator('#cp-snapshot').check();
+  await expect(page.locator('#cp-wasted')).toHaveCount(1, { timeout: 30_000 });
+  await scanAt('Compromise: the snapshot key alone, wasted');
+  await page.locator('#cp-root').selectOption('2');
+  await expect(page.locator('#cp-properties [data-property="malware"][data-holds="false"]')).toHaveCount(1, { timeout: 30_000 });
+  await scanAt('Compromise: two root keys, everything lost');
 
   // ── Rotating keys ───────────────────────────────────────────────────────
   await openTab(page, /Rotating keys/, '#panel-rotation');
@@ -678,6 +690,13 @@ export async function driveAllStates(page: Page, theme: string): Promise<void> {
   await scanAt('Rotation: recovered');
   await page.locator('#rt-steps details.disclosure > summary').first().click();
   await scanAt('Rotation: one step’s checks opened');
+  await page.locator('#rt-ff-run').click();
+  await expect(page.locator('#rt-ff-out .verdict[data-verdict="ff-recovered"]')).toHaveCount(1, { timeout: 60_000 });
+  await scanAt('Rotation: fast-forward recovered');
+  await page.locator('#rt-ff-recovery').uncheck();
+  await page.locator('#rt-ff-run').click();
+  await expect(page.locator('#rt-ff-out .verdict[data-verdict="ff-stuck"]')).toHaveCount(1, { timeout: 60_000 });
+  await scanAt('Rotation: fast-forward stuck without the rule');
 
   // ── The freeze window ───────────────────────────────────────────────────
   await openTab(page, /The freeze window/, '#panel-freeze');

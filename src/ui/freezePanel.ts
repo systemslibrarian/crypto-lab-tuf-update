@@ -3,7 +3,7 @@ import { LIFETIME } from '../tuf/repo';
 import { control, evidenceRetired, h, numberInput, panelIntro, readNumber, threatModel, verdict } from './dom';
 import { checkList } from './checks';
 
-export const NEGATIVE_CLAIM = `A TUF client cannot know that a newer release exists until the timestamp it trusts expires. For up to the timestamp’s lifetime — ${LIFETIME.timestamp} hours here — a mirror that keeps serving the metadata the client already has passes every check, and the client keeps running the release the fix replaces.`;
+export const NEGATIVE_CLAIM = `A client that receives only a replay of the metadata it already trusts cannot tell from that metadata whether a newer release exists. Expiry bounds how long the replay passes — ${LIFETIME.timestamp} hours here, the timestamp’s lifetime — but does not guarantee that the client gets the latest release: until then every check passes, and the client keeps running the release the fix replaces.`;
 
 export function renderFreezePanel(root: HTMLElement): void {
   const hourIn = numberInput('fz-hour', '605', 6);
@@ -39,9 +39,9 @@ export function renderFreezePanel(root: HTMLElement): void {
         ),
         checkList('fz-checks', r.result.rows),
         frozen
-          ? verdict('alarm', `EVERY CHECK PASSED — AND THE CLIENT STILL RUNS 1.4.1, ${now - r.fixPublishedAt} hours after the fix. It will notice at hour ${r.replayedExpires}.`)
+          ? verdict('alarm', `EVERY CHECK PASSED — AND THE CLIENT STILL RUNS 1.4.1, ${now - r.fixPublishedAt} hours after the fix. From hour ${r.replayedExpires} this replay is refused.`)
           : r.result.outcome === 'refused'
-            ? verdict('pass', `REFUSED — ${r.result.reason ?? ''}. From hour ${r.replayedExpires} the replay fails, and the client knows something is wrong.`)
+            ? verdict('pass', `REFUSED — ${r.result.reason ?? ''}. From hour ${r.replayedExpires} the replay fails and the client reports a problem. Refusing does not install the fix: the client still runs ${r.result.installed ?? '1.4.1'} until it reaches fresh, legitimate metadata.`)
             : verdict('pass', 'NOTHING NEW YET — the fix has not been published at this hour.'),
         frozen ? h('div', { class: 'negative-claim', 'data-claim': 'negative' }, h('p', { class: 'negative-claim-title' }, 'What TUF does NOT guarantee'), h('p', {}, NEGATIVE_CLAIM)) : '',
       );
@@ -72,7 +72,7 @@ export function renderFreezePanel(root: HTMLElement): void {
       { class: 'plain-list' },
       h('li', {}, 'Everything runs in one page: repository, mirror and client are simulated, though every signature and hash is real.'),
       h('li', {}, 'Delegated targets roles, consistent snapshots, hashed bin delegations and multi-repository setups are not modelled.'),
-      h('li', {}, 'When the version is unchanged, this client checks the trusted timestamp’s expiry before stopping, as the reference implementation (python-tuf) does when it next loads the snapshot.'),
+      h('li', {}, 'When the version is unchanged, the client keeps its trusted timestamp, checks its expiry, and goes on with the trusted snapshot and targets it names — that is the expiry check that ends the window.'),
     ),
   );
 }

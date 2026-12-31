@@ -5,7 +5,7 @@ import { generateKey, sha256Hex, signCanonical, verifyCanonical } from './crypto
 import { checkThreshold, fileBytes, sign } from './metadata';
 import { TARGET } from './repo';
 import { ALL_CHECKS } from './client';
-import { attackMatrix, buildHistory, clientAt, compromiseMatrix, FIXED, freezeWindow, normalUpdate, rotation, setAt, VULNERABLE, type Attack } from './scenarios';
+import { attackMatrix, buildHistory, clientAt, compromiseFor, compromiseMatrix, effective, fastForward, FIXED, freezeWindow, interruptedUpdate, normalUpdate, rotation, setAt, VULNERABLE, type Attack } from './scenarios';
 
 describe('Canonical JSON and ECDSA P-256', () => {
   it('canonical JSON sorts keys, drops whitespace and refuses non-integers', () => {
@@ -103,6 +103,56 @@ describe('The repository and the client', () => {
     expect(rows['timestamp+snapshot'].freezeHours).toBe(600 + 2160 - 700);
     expect(rows['root×2'].freezeHours).toBe(Infinity);
     expect(rows['root×1'].malwareReason).toContain('1 of 2 required signatures');
+  });
+
+  it('any key set: a key is only useful with the keys above it in the chain, and the presets are rows of the same computation', async () => {
+    expect(effective({ timestamp: false, snapshot: true, targets: true, root: 0 })).toEqual({ timestamp: false, snapshot: false, targets: false });
+    expect(effective({ timestamp: true, snapshot: false, targets: true, root: 1 })).toEqual({ timestamp: true, snapshot: false, targets: false });
+    // A stolen snapshot key alone: the timestamp pins the snapshot's hash, so it buys no more than no keys.
+    const snapOnly = await compromiseFor({ timestamp: false, snapshot: true, targets: false, root: 0 });
+    const none = await compromiseFor({ timestamp: false, snapshot: false, targets: false, root: 0 });
+    expect([snapOnly.malware, snapOnly.rollback, snapOnly.freezeHours]).toEqual([none.malware, none.rollback, none.freezeHours]);
+    // Targets and timestamp without the snapshot key: still no malware; a freeze until the snapshot expires.
+    const tt = await compromiseFor({ timestamp: true, snapshot: false, targets: true, root: 0 });
+    expect(tt.malware).toBe(false);
+    expect(tt.freezeHours).toBe(600 + 168 - 700);
+    // One root key adds nothing to the repository server's keys; two make everything possible.
+    const server1 = await compromiseFor({ timestamp: true, snapshot: true, targets: false, root: 1 });
+    expect([server1.malware, server1.freezeHours]).toEqual([false, 600 + 2160 - 700]);
+    expect((await compromiseFor({ timestamp: false, snapshot: false, targets: true, root: 2 })).malware).toBe(true);
+  });
+
+  it('an update cut short (§5.4–5.6): what passed stays trusted, a replay is then a rollback, and a failed download is retried with unchanged metadata', async () => {
+    const run = await interruptedUpdate();
+    expect(run.corruptSnapshot.result.outcome).toBe('refused');
+    expect(run.corruptSnapshot.result.reason).toContain('differs from the hash the timestamp lists');
+    // The new timestamp was trusted before the snapshot failed; the snapshot and targets were not.
+    expect(run.corruptSnapshot.trusted.timestamp).toBeGreaterThan(50);
+    expect(run.corruptSnapshot.trusted.targets).toBe(2);
+    // So replaying the hour-595 metadata is now refused as a rollback, not accepted as "nothing new".
+    expect(run.replay.result.outcome).toBe('refused');
+    expect(run.replay.result.rows.find((r) => r.key === 'timestamp-version')?.ok).toBe(false);
+    // Metadata passes, the download is corrupted: refused, metadata kept, 1.4.1 still installed.
+    expect(run.corruptFile.result.outcome).toBe('refused');
+    expect(run.corruptFile.result.reason).toContain('does not match the targets metadata');
+    expect(run.corruptFile.trusted).toMatchObject({ targets: 3, installed: '1.4.1' });
+    // The retry: the same timestamp ("nothing new"), and still the right file is fetched and installed.
+    expect(run.retry.result.rows.find((r) => r.key === 'timestamp-version')?.text).toContain('nothing new');
+    expect(run.retry.result.outcome).toBe('installed');
+    expect(run.retry.result.installed).toBe(FIXED);
+  });
+
+  it('fast-forward recovery (§5.3.11): after an inflated timestamp, rotating the timestamp key restores updates — only if the client forgets the old timestamp', async () => {
+    const spec = await fastForward(true);
+    expect(spec.inflated.outcome).not.toBe('refused');
+    expect(spec.stuck.outcome).toBe('refused');
+    expect(spec.stuck.reason).toContain(`trusted v${spec.inflatedVersion}`);
+    expect(spec.afterRotation.rows.find((r) => r.key === 'root-rotation')).toMatchObject({ ok: true, enforced: true });
+    expect(spec.afterRotation.outcome).toBe('installed');
+    expect(spec.afterRotation.installed).toBe('1.4.3');
+    const legacy = await fastForward(false);
+    expect(legacy.afterRotation.outcome).toBe('refused');
+    expect(legacy.afterRotation.reason).toContain(`trusted v${legacy.inflatedVersion}`);
   });
 
   it('rotation: root v2, signed by two root keys, retires the stolen targets key; a root signed by one key is refused', async () => {

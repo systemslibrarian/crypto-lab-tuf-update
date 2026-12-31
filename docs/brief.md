@@ -18,7 +18,8 @@ A repository with the four top-level TUF roles (root 2-of-3, targets, snapshot, 
 
 - Every signature is verified with WebCrypto ECDSA P-256 / SHA-256; key ids are SHA-256 of the canonical public key; a threshold counts distinct authorised keys.
 - Root versions are accepted one at a time, each signed by a threshold of the trusted root's keys and of its own (6.1, 5.3).
-- An unchanged timestamp version stops the update without error (5.4); the trusted timestamp's expiry is still checked, as python-tuf does.
+- Each file becomes trusted as soon as it passes its checks (5.4–5.6); an unchanged timestamp is kept, its expiry checked, and the cycle continues with the trusted snapshot and targets it names; a failed download is retried on the next cycle.
+- When root rotates the timestamp or snapshot keys, the trusted timestamp and snapshot are deleted (5.3.11, fast-forward recovery).
 - Each file must be exactly the version and hash the file above lists; versions may not go backwards; every file must be unexpired.
 - Outcomes are computed by running the client on the files the repository and attacker sign; nothing on the page is a hard-coded result.
 

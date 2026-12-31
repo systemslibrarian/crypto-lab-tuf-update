@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-31T11:37:56.991Z",
-  "baselineBundle": "a1e5df33078858c0ba2da5adb4d06e48",
+  "ranAt": "2026-12-31T14:14:43.587Z",
+  "baselineBundle": "8de9f4ef243fa2a7740e94f2924e7f7b",
   "restoredBundleMatches": true,
-  "killed": 12,
-  "total": 12,
+  "killed": 16,
+  "total": 16,
   "records": [
     {
       "id": "M01",
@@ -25,7 +25,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.8s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:193:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.7s)"
     },
     {
       "id": "M03",
@@ -62,7 +62,7 @@
     },
     {
       "id": "M06",
-      "what": "targets metadata never expires",
+      "what": "trusted targets metadata never expires",
       "file": "src/tuf/client.ts",
       "owner": "npx vitest run -t \"key compromise\"",
       "ownerPassedUnmutated": true,
@@ -91,7 +91,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:67:3 › displayed claims › a keyless mirror fools the signed list and never the TUF client; each check group stops its own attack (513ms)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:67:3 › displayed claims › a keyless mirror fools the signed list and never the TUF client; each check group stops its own attack (510ms)"
     },
     {
       "id": "M09",
@@ -113,7 +113,7 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.6s)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:193:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (5.5s)"
     },
     {
       "id": "M11",
@@ -124,7 +124,51 @@
       "bundleHashChanged": true,
       "ownerFailedMutated": true,
       "result": "KILLED",
-      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:121:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (533ms)"
+      "evidence": "✘  1 [claims] › e2e/claims.spec.ts:193:3 › displayed claims › the negative claim: every check passes at hour 605, and the client still runs 1.4.1 (539ms)"
+    },
+    {
+      "id": "M13",
+      "what": "no fast-forward recovery: rotated timestamp keys leave the inflated timestamp trusted",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"fast-forward recovery\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > fast-forward recovery (§5.3.11): after an inflated timestamp, rotating the timestamp key restores updates — only if the client forgets the old timestamp"
+    },
+    {
+      "id": "M14",
+      "what": "a verified timestamp is trusted only when the whole update succeeds",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"an update cut short\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > an update cut short (§5.4–5.6): what passed stays trusted, a replay is then a rollback, and a failed download is retried with unchanged metadata"
+    },
+    {
+      "id": "M15",
+      "what": "an unchanged timestamp ends the cycle: a failed download is never retried",
+      "file": "src/tuf/client.ts",
+      "owner": "npx vitest run -t \"an update cut short\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > an update cut short (§5.4–5.6): what passed stays trusted, a replay is then a rollback, and a failed download is retried with unchanged metadata"
+    },
+    {
+      "id": "M16",
+      "what": "the interactive matrix counts the snapshot key without the timestamp key (shown on the page)",
+      "file": "src/tuf/scenarios.ts",
+      "owner": "npx vitest run -t \"any key set\"",
+      "ownerPassedUnmutated": true,
+      "bundleHashChanged": true,
+      "ownerFailedMutated": true,
+      "result": "KILLED",
+      "evidence": "FAIL  src/tuf/tuf.test.ts > The repository and the client > any key set: a key is only useful with the keys above it in the chain, and the presets are rows of the same computation"
     },
     {
       "id": "M12",

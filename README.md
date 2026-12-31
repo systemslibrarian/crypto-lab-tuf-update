@@ -14,10 +14,10 @@ This lab runs a TUF repository and client in the page. Every signature is real E
 
 ## Exhibits
 
-1. **Roles and an ordinary update** — the four roles, their keys, thresholds and lifetimes; an update from 1.4.1 to 1.4.2 with every check the client makes, in order.
+1. **Roles and an ordinary update** — the four roles, their keys, thresholds and lifetimes on a logarithmic timeline; an update from 1.4.1 to 1.4.2 with every check the client makes, in order; and an update that fails halfway, where what was verified stays trusted and a failed download is retried.
 2. **Signed is not enough** — a malicious mirror replays, rolls back, mixes and signs with its own key, against a client that checks one signed list and against TUF; switch the TUF client's checks off to see what each stops.
-3. **Key compromise** — for each set of stolen keys: can the attacker install a backdoor, roll the client back, and for how long can it freeze it? The freeze window is measured by running the client at the bound.
-4. **Rotating keys** — the targets key is stolen and a backdoor installs; a new root, signed by two of three root keys, names a new targets key, and the stolen key's signatures stop counting. A root signed by one stolen root key is refused.
+3. **Key compromise** — choose any stolen keys and see which properties remain: no arbitrary software, no rollback, a bounded freeze. Seven key sets side by side; every freeze window is measured by running the client at the bound.
+4. **Rotating keys** — the targets key is stolen and a backdoor installs; a new root, signed by two of three root keys, names a new targets key (the table shows the trust that changed), and the stolen key's signatures stop counting. A root signed by one stolen root key is refused. Then the fast-forward trap: an inflated timestamp version, and the §5.3.11 rule that lets the client recover when the key rotates.
 5. **The freeze window** — the negative claim: replaying the client's own metadata passes every check until the trusted timestamp expires.
 6. **Challenge** — `def forge(oracle) -> dict:` in Python: play the mirror and keep the client off the fix.
 
@@ -55,11 +55,11 @@ npm run test:student-mutations
 
 ## Build & Verify
 
-- **Unit tests (Vitest): 27 tests in 5 files** — canonical JSON, ECDSA signing and threshold counting; the repository's history; the client against every attack; each check group against the attacks it stops; the key-compromise matrix with freeze windows confirmed by running the client at each bound; rotation; the freeze window; the Challenge game, including every published combination at hours 612 and 700 run through the real client; shared fixtures.
+- **Unit tests (Vitest): 30 tests in 5 files** — canonical JSON, ECDSA signing and threshold counting; the repository's history; the client against every attack; each check group against the attacks it stops; the key-compromise matrix with freeze windows confirmed by running the client at each bound, and arbitrary key sets; rotation; fast-forward recovery; an update cut short (§5.4–5.6) and a retried download; the freeze window; the Challenge game, including every published combination at hours 612 and 700 run through the real client; shared fixtures.
 - **Native Python kit: 15 tests** — the same game decided from the numbers, the 80 shared fixture cases the real client produced, the worked program and control, an oracle that offers `observe` and nothing else in a separate process, caught misuse, answers sent as on the page, async programs, the 4-second limit and the `run_game.py` command.
-- **Claims suite (Playwright): 20 tests** — five displayed-claim tests that re-derive the page's numbers independently (every served file re-hashed and every signature re-verified with node:crypto, the attack and compromise tables against the specification's rules, rotation, and the negative-claim fixture at hours 605, 611 and 612), the reading section, and the Challenge's identity, exact runs, fail-closed paths, lifecycle, sharing and accessibility states.
+- **Claims suite (Playwright): 24 tests** — nine displayed-claim tests that re-derive the page's numbers independently (every served file re-hashed and every signature re-verified with node:crypto, the lifetime chart's scale, the interrupted update, the attack and compromise tables against the specification's rules, the interactive matrix against the table, rotation and its trust table, fast-forward recovery, and the negative-claim fixture at hours 605, 611 and 612), the reading section, and the Challenge's identity, exact runs, fail-closed paths, lifecycle, sharing and accessibility states.
 - **Maintenance controls: 12 tests** on the workflow, pinning and provenance, run before every build.
-- **Mutation ledgers: 23 of 23 killed** — 12 in `scripts/mutate.mjs` (foreign keys counted toward a threshold, an unchanged timestamp trusted for ever, no rollback checks, no targets consistency, thresholds of one, targets that never expire, an unchecked download, an unsigned list installed, a wrong hash shown, both §4.1d bites and an accessibility bite) and 11 in `mutations/check-student-challenge.mjs` (inverted scorer, the fix counted as a win, expiry ignored, future versions shown, an unpublished answer accepted, a second call, an argument, sticky failure, any answer accepted, the random source, the window). Evidence in `mutations/observed.json` and `docs/evidence/student-challenge-mutations.json`.
+- **Mutation ledgers: 27 of 27 killed** — 16 in `scripts/mutate.mjs` (foreign keys counted toward a threshold, an unchanged timestamp trusted for ever, no rollback checks, no targets consistency, thresholds of one, trusted targets that never expire, an unchecked download, an unsigned list installed, a wrong hash shown, no fast-forward recovery, a timestamp trusted only at the end, a download never retried, the key chain ignored, both §4.1d bites and an accessibility bite) and 11 in `mutations/check-student-challenge.mjs` (inverted scorer, the fix counted as a win, expiry ignored, future versions shown, an unpublished answer accepted, a second call, an argument, sticky failure, any answer accepted, the random source, the window). Evidence in `mutations/observed.json` and `docs/evidence/student-challenge-mutations.json`.
 - **Accessibility gate: 4 full-drive tests** — axe-core WCAG 2.1 A/AA, arithmetic and non-text contrast, reflow at 380px, scroll-region and focus oracles over every driven state in dark and light.
 
 ## Claim-to-evidence table
@@ -68,9 +68,9 @@ The full table is in [claims.md](claims.md).
 
 ## Negative claim
 
-> A TUF client cannot know that a newer release exists until the timestamp it trusts expires. For up to the timestamp’s lifetime — 24 hours here — a mirror that keeps serving the metadata the client already has passes every check, and the client keeps running the release the fix replaces.
+> A client that receives only a replay of the metadata it already trusts cannot tell from that metadata whether a newer release exists. Expiry bounds how long the replay passes — 24 hours here, the timestamp’s lifetime — but does not guarantee that the client gets the latest release: until then every check passes, and the client keeps running the release the fix replaces.
 
-Evidence fixture (exhibit 05, hour 605): every enforced check ✓, the client runs 1.4.1 five hours after 1.4.2 was published — **EVERY CHECK PASSED — AND THE CLIENT STILL RUNS 1.4.1**. At hour 612 the same replay is refused.
+Evidence fixture (exhibit 05, hour 605): every check of the cycle made and passed — root expiry, timestamp signatures, the unchanged timestamp, its expiry, and the trusted snapshot and targets it leads to — and the client runs 1.4.1 five hours after 1.4.2 was published — **EVERY CHECK PASSED — AND THE CLIENT STILL RUNS 1.4.1**. At hour 612 the same replay is refused; refusing it does not install the fix.
 
 ## Notes on the brief
 

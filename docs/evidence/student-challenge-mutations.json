@@ -1,10 +1,10 @@
 {
-  "recordedAt": "2026-12-31T11:37:57.106Z",
+  "recordedAt": "2026-12-31T14:07:53.343Z",
   "baselinePassed": 8,
   "baselineBuildPassed": true,
   "baselineBundle": {
-    "file": "index-DrGBhDMR.js",
-    "sha256": "77966341304b3e7eb32c3eb2ac4eb3e33c3e67d3ce0cf6d3ac742dbed474de52"
+    "file": "index-DlumcTNL.js",
+    "sha256": "b9c2b67d6d6f2289982301192b0f3004993927dec08d5bac30c3ae2c72cf9f51"
   },
   "validationCommand": "npm run build",
   "sources": {
@@ -24,7 +24,7 @@
       "name": "inverted scorer",
       "owner": "The mirror Challenge replaying the client’s own metadata wins exactly as predicted over every byte: 1, 1, 12/16, 0",
       "failureMessages": [
-        "AssertionError: signed-index: expected +0 to be 16 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:34:24\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: signed-index: expected +0 to be 16 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:34:24\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "shared browser/Python fixtures cases.json: the real client gives every recorded outcome",
@@ -34,8 +34,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-BmkP-xM1.js",
-        "sha256": "7bb9957e6f06fe74f66744d3743213cfd6bbffac6ea54a5dd678f71a52ca9b79"
+        "file": "index-C38o95kB.js",
+        "sha256": "92b98897ab15da7483954ab802d9275506755667c8dd95ecbbe7986e0a62c093"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -47,7 +47,7 @@
       "name": "fix counted as a win",
       "owner": "The mirror Challenge serving the latest metadata installs the fix, so it never wins",
       "failureMessages": [
-        "AssertionError: signed-index: expected true to be false // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:39:100\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: signed-index: expected true to be false // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:39:100\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "shared browser/Python fixtures cases.json: the real client gives every recorded outcome",
@@ -56,8 +56,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-BMOJdFM7.js",
-        "sha256": "56bc75c7a9a49f0befa5c6f3eacc339ca0d6368c6ed94956853edcd6b3d081da"
+        "file": "index-GOOePmQo.js",
+        "sha256": "cf908fe94fb2d100b156918b6b330fcee471ba600e7d72035a816158d5878632"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -69,7 +69,7 @@
       "name": "expiry ignored in tuf exercises",
       "owner": "The mirror Challenge replaying the client’s own metadata wins exactly as predicted over every byte: 1, 1, 12/16, 0",
       "failureMessages": [
-        "AssertionError: tuf-window: expected 16 to be 12 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:34:24\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: tuf-window: expected 16 to be 12 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:34:24\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "shared browser/Python fixtures cases.json: the real client gives every recorded outcome",
@@ -78,8 +78,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-BTFwsSIz.js",
-        "sha256": "823fc3ad429f9cb41224159663e9096fa00025dedf6a1ea23785f8417df9fd20"
+        "file": "index-DTwSh_zC.js",
+        "sha256": "43a66251ab7f6846e5a073b820c956cd06413da1d6885135790570ffd8449d21"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -91,7 +91,7 @@
       "name": "future versions shown",
       "owner": "The mirror Challenge the hour is the window start plus the byte mod 16, and the view shows only what is published by then",
       "failureMessages": [
-        "AssertionError: expected false to be true // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:25:65\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: expected false to be true // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:25:65\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [
         "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer"
@@ -99,8 +99,8 @@
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-By6mxV1m.js",
-        "sha256": "d05effc6922865919ecb9f45e798357f42fe7b5fb6e4b93d57247029ab247616"
+        "file": "index-ChtbSk68.js",
+        "sha256": "9b093d233dd9ae20bc6110b0c2d550adc9dae7e5a6052ec574d4568b143ee80b"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -112,14 +112,14 @@
       "name": "unpublished answer accepted",
       "owner": "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer",
       "failureMessages": [
-        "Error: promise resolved \"{ won: false, title: 'Refused', …(3) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:70:75\n    at async file:///home/"
+        "Error: promise resolved \"{ won: false, title: 'Refused', …(3) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:70:75\n    at async file:///home/"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-DPHoDucT.js",
-        "sha256": "b062c1f8b1c225f515ea3564f090ced5985dbaaf8105b60a20f1b9240faf0cf3"
+        "file": "index-BBxe2jWw.js",
+        "sha256": "675c0651465ded68e272da95ca84020230e2be4b3ed5e558bd5d67fff67ebbad"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -131,14 +131,14 @@
       "name": "second observation permitted",
       "owner": "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer",
       "failureMessages": [
-        "Error: promise resolved \"{ now: 700, client: { …(4) }, …(1) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:58:40\n    at async file:///home/cl"
+        "Error: promise resolved \"{ now: 700, client: { …(4) }, …(1) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:58:40\n    at async file:///home/cl"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-B0jq5ITA.js",
-        "sha256": "a5fa3129a4ddcce51fc117cfe90516fe63096602388291f2194d0e77d1b2a9c1"
+        "file": "index-Co0EfYin.js",
+        "sha256": "49e75c61e927a6b1022961641e12853d8bbc612fe60c9ce61d6dd5003c7fa46c"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -150,14 +150,14 @@
       "name": "argument accepted",
       "owner": "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer",
       "failureMessages": [
-        "Error: promise resolved \"{ now: 700, client: { …(4) }, …(1) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:61:41\n    at async file:///home/cl"
+        "Error: promise resolved \"{ now: 700, client: { …(4) }, …(1) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:61:41\n    at async file:///home/cl"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-C-EPWy3q.js",
-        "sha256": "fac0304d7d9f90175f7f8d366e15efba1ff861edc360f051aa77715406e1b0b7"
+        "file": "index-CMkijJ8K.js",
+        "sha256": "053a242029519feaa698696e18972f0d329e0262d827fa0b4dde84dbcae05947"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -169,14 +169,14 @@
       "name": "forgotten sticky failure",
       "owner": "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer",
       "failureMessages": [
-        "Error: promise resolved \"{ won: false, title: 'Refused', …(3) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:59:70\n    at async file:///home/"
+        "Error: promise resolved \"{ won: false, title: 'Refused', …(3) }\" instead of rejecting\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:59:70\n    at async file:///home/"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-Dmc62dxl.js",
-        "sha256": "53d5dd949c34f3f8e604d494896d991ac192f618b7d56b8b77ee7c7308841707"
+        "file": "index-Dr-VYYJn.js",
+        "sha256": "dd8345a9fd78605695588ffec0a24ef0b6fd2861fa209735a2cc0bdec9f4f5fc"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -188,14 +188,14 @@
       "name": "any answer accepted",
       "owner": "The mirror Challenge fails closed: a second observation, an argument, an unpublished version or a malformed answer",
       "failureMessages": [
-        "Error: expected [Function] to throw error including 'Return {\"timestamp\": <version>, \"snap…' but got 'Cannot read properties of undefined (…'\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challe"
+        "Error: expected [Function] to throw error including 'Return {\"timestamp\": <version>, \"snap…' but got 'Cannot read properties of undefined (…'\n    at _Assertion.__VITEST_REJECTS__ (file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/index.D5jWOaqm.js:2181:33)\n    at _Assertion.propertyGetter (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1607:27)\n    at Reflect.get (<anonymous>)\n    at Object.proxyGetter [as get] (file:///home/claude/crypto-lab-tuf-update/node_modules/chai/index.js:1696:22)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challe"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-CKHqjNVv.js",
-        "sha256": "b3e59a89b38c0bcc6b1bcea3ed01ec09babe34b2e54feef672271990fea158bf"
+        "file": "index-BjxbSC7S.js",
+        "sha256": "e6d3cdb1d92c68c3206bff7773314e55591c21c697e37edc4e7e841261ec2a20"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -207,14 +207,14 @@
       "name": "secrets not from crypto randomness",
       "owner": "The mirror Challenge draws exactly one random byte per game, and refuses a bad random source",
       "failureMessages": [
-        "AssertionError: expected 2 to be 1 // Object.is equality\n    at Object.randomBytes (/tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:80:78)\n    at createMirrorGame (/tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.ts:84:26)\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:80:11\n    at file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///home/claude/c"
+        "AssertionError: expected 2 to be 1 // Object.is equality\n    at Object.randomBytes (/tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:80:78)\n    at createMirrorGame (/tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.ts:84:26)\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:80:11\n    at file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:1695:35\n    at file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:26\n    at file:///home/claude/c"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-B_MkoEgq.js",
-        "sha256": "3f40c15859a48622282910d19d22484c21a7e180712bab22df01c85bb28e79e2"
+        "file": "index-CNeXsIox.js",
+        "sha256": "5e1838eda784abd1d977fc6cdc9984a2d84c8622084450db3de85b0e6b3f8d2a"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -226,14 +226,14 @@
       "name": "wrong window",
       "owner": "The mirror Challenge the hour is the window start plus the byte mod 16, and the view shows only what is published by then",
       "failureMessages": [
-        "AssertionError: expected 603 to be 611 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-xJ4TVD/src/challenge/mirror-game.test.ts:23:19\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
+        "AssertionError: expected 603 to be 611 // Object.is equality\n    at /tmp/tuf-update-challenge-mutations-vKTkfU/src/challenge/mirror-game.test.ts:23:19\n    at async file:///home/claude/crypto-lab-tuf-update/node_modules/vitest/dist/chunks/run.zBhXlcZQ.js:2864:20"
       ],
       "otherFailures": [],
       "typecheckPassed": true,
       "buildPassed": true,
       "productionBundle": {
-        "file": "index-DK_tXZJA.js",
-        "sha256": "272db0ce5fe21d6ddb6f312b440889467b84f169a1865089e3a598b0b9b3daea"
+        "file": "index-C-PdHr0g.js",
+        "sha256": "1244f18e89ebb2579aa9219fc236b55506f773d7d76715ea68cc750bb6153466"
       },
       "productionBundleChanged": true,
       "mutatedSha256": {
@@ -244,8 +244,8 @@
   ],
   "restoredPassed": 8,
   "restoredBundle": {
-    "file": "index-DrGBhDMR.js",
-    "sha256": "77966341304b3e7eb32c3eb2ac4eb3e33c3e67d3ce0cf6d3ac742dbed474de52"
+    "file": "index-DlumcTNL.js",
+    "sha256": "b9c2b67d6d6f2289982301192b0f3004993927dec08d5bac30c3ae2c72cf9f51"
   },
   "restored": true,
   "allKilled": true
